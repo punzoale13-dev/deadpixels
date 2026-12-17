@@ -1,0 +1,11 @@
+# Blueprint Render: relay WebSocket gratuito per DEAD PIXELS.
+# Su Render: New -> Blueprint -> collega il repository GitHub con questo file.
+services:
+  - type: web
+    name: deadpixels-relay
+    runtime: python
+    plan: free
+    rootDir: server
+    buildCommand: "true"
+    startCommand: python3 relay_ws.py
+    healthCheckPath: /
